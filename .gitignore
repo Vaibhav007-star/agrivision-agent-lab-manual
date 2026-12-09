@@ -1,0 +1,7 @@
+# Ignore Microsoft Office temporary lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+.DS_Store
+Thumbs.db
