@@ -1,0 +1,83 @@
+<mxfile host="app.diagrams.net" modified="2026-12-11T09:10:00.000Z" agent="diagrams.net" version="24.7.17" type="device">
+  <diagram id="atm-use-case" name="1. ATM Use Case Diagram">
+    <mxGraphModel dx="1000" dy="650" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="600">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" value="ATM System" style="shape=umlFrame;whiteSpace=wrap;html=1;width=120;height=30;fillColor=#f8faf8;strokeColor=#1b4332;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="60" width="400" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-cust" value="Customer" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#1b4332;fillColor=#d8f3dc;" vertex="1" parent="1">
+          <mxGeometry x="80" y="220" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="actor-bank" value="Bank" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#1b4332;fillColor=#d8f3dc;" vertex="1" parent="1">
+          <mxGeometry x="710" y="220" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1" value="Withdraw cash" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d8f3dc;strokeColor=#1b4332;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="120" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2" value="Check balance" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d8f3dc;strokeColor=#1b4332;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="210" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3" value="Deposit cash" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d8f3dc;strokeColor=#1b4332;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="300" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4" value="Change PIN" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d8f3dc;strokeColor=#1b4332;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="390" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="actor-cust" target="uc1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="actor-cust" target="uc2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="actor-cust" target="uc3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="actor-cust" target="uc4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="uc1" target="actor-bank"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="uc2" target="actor-bank"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="uc3" target="actor-bank"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="uc4" target="actor-bank"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="atm-class" name="2. ATM Class Diagram">
+    <mxGraphModel dx="1000" dy="650" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="620">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cls-atm" value="ATM&#xa;---&#xa;- atmId: String&#xa;- location: String&#xa;- cashAvailable: double&#xa;---&#xa;+ authenticate(card, pin): bool&#xa;+ dispenseCash(amount): bool" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1">
+          <mxGeometry x="80" y="80" width="220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-card" value="Card&#xa;---&#xa;- cardNumber: String&#xa;- expiryDate: Date&#xa;- pinHash: String&#xa;---&#xa;+ validatePIN(pin): bool&#xa;+ isExpired(): bool" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1">
+          <mxGeometry x="80" y="340" width="220" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-acc" value="Account&#xa;---&#xa;- accountNumber: String&#xa;- balance: double&#xa;- accountType: String&#xa;---&#xa;+ debit(amount): bool&#xa;+ credit(amount): void&#xa;+ getBalance(): double" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1">
+          <mxGeometry x="520" y="330" width="220" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-txn" value="Transaction&#xa;---&#xa;- txnId: String&#xa;- amount: double&#xa;- timestamp: DateTime&#xa;- status: String&#xa;---&#xa;+ execute(): bool&#xa;+ printReceipt(): String" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1">
+          <mxGeometry x="520" y="80" width="220" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" value="1..* processes" edge="1" parent="1" source="cls-atm" target="cls-txn"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a2" value="reads 1" edge="1" parent="1" source="cls-atm" target="cls-card"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a3" value="linked to 1" edge="1" parent="1" source="cls-card" target="cls-acc"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="a4" value="updates 1" edge="1" parent="1" source="cls-txn" target="cls-acc"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="atm-seq" name="3. Sequence - Withdraw Cash">
+    <mxGraphModel dx="1000" dy="650" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="620">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="l-cust" value="Customer" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1">
+          <mxGeometry x="80" y="60" width="100" height="460" as="geometry" />
+        </mxCell>
+        <mxCell id="l-atm" value="ATM" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1">
+          <mxGeometry x="280" y="60" width="100" height="460" as="geometry" />
+        </mxCell>
+        <mxCell id="l-bank" value="Bank" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1">
+          <mxGeometry x="480" y="60" width="100" height="460" as="geometry" />
+        </mxCell>
+        <mxCell id="l-acc" value="Account" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;collapsible=0;recursiveResize=0;outlineConnect=0;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1">
+          <mxGeometry x="680" y="60" width="100" height="460" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
