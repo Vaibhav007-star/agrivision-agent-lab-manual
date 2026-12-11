@@ -11,10 +11,11 @@
 
 | Branch | Contents |
 | :--- | :--- |
-| `main` | Complete merged lab manual (`Lab-1/`, `Lab-2/`, `Lab-3/`) |
+| `main` | Complete merged lab manual (`Lab-1/`, `Lab-2/`, `Lab-3/`, `Lab-4/`) |
 | `lab-1` | **Lab 1:** Problem Statement (`Lab-1/`) |
 | `lab-2` | **Lab 2:** SRS v1.0 (`srs-v1.0` tag), SDD v0.1 Outline, Test Plan v1.0 & RTM (`Lab-2/`) |
 | `lab-3` | **Lab 3:** SCM Plan, Change Request Log, Risk Register, RMMM Plan (`Lab-3/`) & SRS v1.1 (`CR-01`) |
+| `lab-4` | **Lab 4:** CASE Tool Study Report (`diagrams.net`) & ATM Practice Diagrams (`Lab-4/04-case-tool-study/`) |
 
 ---
 
@@ -34,3 +35,8 @@
 - `Lab-3/AgriVision_Agent_Lab3_Change_Request_Log_v1.0.docx` — Change Request Log (`CR-01`)
 - `Lab-3/AgriVision_Agent_Lab3_Risk_Register_v1.0.docx` — Sorted Risk Register (10 Risks)
 - `Lab-3/AgriVision_Agent_Lab3_RMMM_Plan_v1.0.docx` — RMMM Plan for Top 5 Risks
+
+### Lab 4 — Design-Phase CASE Tool Study & Practice Diagrams
+- `Lab-4/AgriVision_Agent_Lab4_CASE_Tool_Study_Report_v1.0.docx` — `diagrams.net (draw.io)` Study Report + embedded diagrams
+- `Lab-4/04-case-tool-study/atm_practice_diagrams.drawio` — Multi-page draw.io project file
+- `Lab-4/04-case-tool-study/01_atm_use_case.png`, `02_atm_class_diagram.png`, `03_atm_sequence_withdraw_cash.png`
