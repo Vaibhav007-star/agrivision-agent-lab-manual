@@ -1,0 +1,80 @@
+<mxfile host="app.diagrams.net" modified="2026-12-15T12:50:00.000Z" agent="diagrams.net" version="24.7.17" type="device">
+  <diagram id="ava-uc" name="1. Use Case Diagram">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" page="1" pageWidth="950" pageHeight="650">
+      <root>
+        <mxCell id="0" /><mxCell id="1" parent="0" />
+        <mxCell id="sys" value="AgriVision Agent" style="shape=umlFrame;whiteSpace=wrap;html=1;width=150;height=30;fillColor=#f8faf8;strokeColor=#1b4332;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="220" y="40" width="480" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="a-farmer" value="Farmer" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;strokeColor=#1b4332;fillColor=#d8f3dc;" vertex="1" parent="1">
+          <mxGeometry x="70" y="250" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="a-officer" value="Extension Officer" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;strokeColor=#1b4332;fillColor=#d8f3dc;" vertex="1" parent="1">
+          <mxGeometry x="810" y="130" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="a-weather" value="Weather &amp; LLM APIs" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;strokeColor=#1b4332;fillColor=#d8f3dc;" vertex="1" parent="1">
+          <mxGeometry x="810" y="300" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="a-sms" value="SMS Gateway" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;strokeColor=#1b4332;fillColor=#d8f3dc;" vertex="1" parent="1">
+          <mxGeometry x="810" y="460" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1" value="UC-01: Capture &amp; Submit Leaf Image" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1"><mxGeometry x="260" y="70" width="210" height="55" as="geometry" /></mxCell>
+        <mxCell id="uc2" value="UC-02: Classify Disease &amp; Gate Confidence" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1"><mxGeometry x="450" y="150" width="220" height="55" as="geometry" /></mxCell>
+        <mxCell id="uc3" value="UC-03: Generate RAG + Weather Advisory" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1"><mxGeometry x="270" y="235" width="220" height="55" as="geometry" /></mxCell>
+        <mxCell id="uc4" value="UC-04: Bilingual / Voice Query" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1"><mxGeometry x="270" y="315" width="210" height="55" as="geometry" /></mxCell>
+        <mxCell id="uc5" value="UC-05: View Field &amp; Crop History" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1"><mxGeometry x="270" y="395" width="210" height="55" as="geometry" /></mxCell>
+        <mxCell id="uc6" value="UC-06: Review Flagged Cases &amp; GIS" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1"><mxGeometry x="460" y="475" width="210" height="55" as="geometry" /></mxCell>
+        <mxCell id="uc7" value="UC-07: Send SMS Alert / TFLite Fallback" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d8f3dc;strokeColor=#1b4332;" vertex="1" parent="1"><mxGeometry x="250" y="525" width="220" height="55" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ava-act" name="2. Activity Diagram">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" page="1" pageWidth="950" pageHeight="650">
+      <root><mxCell id="0" /><mxCell id="1" parent="0" />
+        <mxCell id="act-note" value="Activity Diagram: Crop Disease Diagnosis &amp; Advisory (Farmer | VisionClassifier | AgronomyAgent)" style="text;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="20" width="600" height="30" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ava-cls" name="3. Class Diagram">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" page="1" pageWidth="1050" pageHeight="700">
+      <root><mxCell id="0" /><mxCell id="1" parent="0" />
+        <mxCell id="cls-note" value="Class Diagram: Farmer, CropScan, VisionClassifier, DiagnosisResult, AgronomyAgent, Recommendation, ExtensionOfficer, AuditRepository" style="text;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="20" width="850" height="30" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ava-seq1" name="4a. Sequence - Diagnosis">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" page="1" pageWidth="1050" pageHeight="680">
+      <root><mxCell id="0" /><mxCell id="1" parent="0" />
+        <mxCell id="seq1-note" value="Sequence Diagram 1: Diagnose Crop Disease (UC-02 &amp; UC-03)" style="text;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="20" width="600" height="30" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ava-seq2" name="4b. Sequence - Offline &amp; SMS">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" page="1" pageWidth="950" pageHeight="620">
+      <root><mxCell id="0" /><mxCell id="1" parent="0" />
+        <mxCell id="seq2-note" value="Sequence Diagram 2: Offline TFLite Fallback &amp; SMS Alert (UC-01 &amp; UC-07)" style="text;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="20" width="600" height="30" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ava-stm" name="5. State Machine - CropScan">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" page="1" pageWidth="950" pageHeight="600">
+      <root><mxCell id="0" /><mxCell id="1" parent="0" />
+        <mxCell id="stm-note" value="State Machine Diagram: CropScan Lifecycle" style="text;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="20" width="500" height="30" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ava-cmp" name="6. Component Diagram">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" page="1" pageWidth="950" pageHeight="620">
+      <root><mxCell id="0" /><mxCell id="1" parent="0" />
+        <mxCell id="cmp-note" value="Component Diagram: Layered AgriVision Agent Architecture" style="text;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="20" width="500" height="30" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ava-dep" name="7. Deployment Diagram">
+    <mxGraphModel dx="1100" dy="700" grid="1" gridSize="10" page="1" pageWidth="950" pageHeight="620">
+      <root><mxCell id="0" /><mxCell id="1" parent="0" />
+        <mxCell id="dep-note" value="Deployment Diagram: Hardware Nodes &amp; External Services" style="text;html=1;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="40" y="20" width="500" height="30" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
