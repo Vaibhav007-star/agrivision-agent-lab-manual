@@ -11,13 +11,14 @@
 
 | Branch | Contents |
 | :--- | :--- |
-| `main` | Complete merged lab manual (`Lab-1/` through `Lab-6/`) |
+| `main` | Complete final portfolio (`Lab-1/` through `Lab-7/`) |
 | `lab-1` | **Lab 1:** Problem Statement (`Lab-1/`) |
-| `lab-2` | **Lab 2:** SRS v1.0 (`srs-v1.0`), SDD v0.1, Test Plan v1.0–v1.2 (`Lab-2/`) |
+| `lab-2` | **Lab 2:** SRS v1.0 (`srs-v1.0`), SDD v0.1, Test Plan v1.0–v1.3 (`Lab-2/`) |
 | `lab-3` | **Lab 3:** SCM Plan, Change Request Log, Risk Register, RMMM Plan (`Lab-3/`) & SRS v1.1 (`CR-01`) |
 | `lab-4` | **Lab 4:** CASE Tool Study Report (`diagrams.net`) & ATM Practice Diagrams (`Lab-4/04-case-tool-study/`) |
 | `lab-5` | **Lab 5:** Complete UML Design Model, 8 Exported Diagrams, `SDD v1.0` (`design-v1.0`), & Updated RTM (`Test Plan v1.1`) |
 | `lab-6` | **Lab 6:** Unit (`UT-01`–`UT-21`) & Integration (`IT-01`–`IT-12`) Test Case Workbook (`Lab-6/`) & `Test Plan v1.2` |
+| `lab-7` | **Lab 7:** Black-Box (`BB-01`–`BB-18`, `ST-01`–`ST-11`) & White-Box (`WB-01`–`WB-04`) Tests, Flow Graph, Final RTM (`Test Plan v1.3`, `test-v1.0` tag) |
 
 ---
 
@@ -30,7 +31,7 @@
 - `Lab-2/AgriVision_Agent_Lab2_SRS_v1.0.docx` *(Baseline tag `srs-v1.0`)*
 - `Lab-2/AgriVision_Agent_Lab2_SRS_v1.1.docx` *(Updated via `CR-01`, tag `srs-v1.1`)*
 - `Lab-2/AgriVision_Agent_Lab2_SDD_v0.1.docx`
-- `Lab-2/AgriVision_Agent_Lab2_Test_Plan_v1.0.docx` → `v1.1` (Lab 5 Design RTM) → `v1.2` (Lab 6 UT/IT RTM)
+- `Lab-2/AgriVision_Agent_Lab2_Test_Plan_v1.0.docx` → `v1.1` (Lab 5) → `v1.2` (Lab 6) → `v1.3` (Lab 7 Final RTM)
 
 ### Lab 3 — SCM & Risk Management
 - `Lab-3/AgriVision_Agent_Lab3_SCM_Plan_v1.0.docx`
@@ -47,4 +48,9 @@
 - `Lab-5/05-design-model/agrivision_design_model.drawio` & 8 exported UML PNGs
 
 ### Lab 6 — Unit & Integration Test Cases
-- `Lab-6/AgriVision_Agent_Lab6_Unit_and_Integration_Test_Cases.xlsx` — 5-sheet workbook (`Overview_&_Strategy`, `Unit_Test_Cases` `UT-01`..`UT-21`, `Integration_Test_Cases` `IT-01`..`IT-12`, `RTM_Summary`, `Review_Checklist`)
+- `Lab-6/AgriVision_Agent_Lab6_Unit_and_Integration_Test_Cases.xlsx`
+
+### Lab 7 — Black-Box & White-Box Test Case Design (Final Portfolio)
+- `Lab-7/AgriVision_Agent_Lab7_BlackBox_and_WhiteBox_Tests.xlsx` *(6-sheet workbook: `EP_&_BVA`, `Decision_Table`, `State_Transition`, `WhiteBox_Basis_Path`, `Complete_RTM`, `Review_Checklist`)*
+- `Lab-7/AgriVision_Agent_Lab7_Test_Design_Report_v1.0.docx` *(Baseline tag `test-v1.0`)*
+- `Lab-7/07_flow_graph_process_crop_scan.png` *(McCabe Flow Graph, `V(G) = 4`)*
